@@ -7,3 +7,5 @@
 - pylint
 ## SCM
 - GitLens
+## etc.
+-REST client
